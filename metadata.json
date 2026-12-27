@@ -1,0 +1,6 @@
+{
+  "name": "FOOD AI",
+  "description": "Live camera AI food scanner event game that classifies food as Healthy, Junk / Limit, or Uncertain with bold full-screen color verdicts, voice readout, and winner animations. Made by Burhan Lakdawala.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
